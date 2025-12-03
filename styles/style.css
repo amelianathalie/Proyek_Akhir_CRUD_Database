@@ -1,0 +1,54 @@
+/* Reset & font */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #fdf2f8; /* soft pink background */
+}
+
+/* Container dashboard */
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+/* Judul */
+.dashboard-container h1 {
+    color: #ff1493; /* tegas pink */
+    margin-bottom: 50px;
+}
+
+/* Kotak utama */
+.dashboard-box {
+    display: flex;
+    gap: 30px;
+    background-color: #fff;
+    padding: 50px 80px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Card tombol */
+.dashboard-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    height: 100px;
+    background-color: #ffb6c1; /* pink pastel */
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: all 0.3s;
+}
+
+.dashboard-card:hover {
+    background-color: #ff69b4; /* pink cerah */
+    transform: translateY(-5px);
+}
